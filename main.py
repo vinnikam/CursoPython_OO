@@ -3,15 +3,16 @@ from Persona import Persona
 
 #Funcion principal
 def main():
-    print(f'Iniciando programa ')  # Press Ctrl+F8 to toggle the breakpoint.
-    nombre = input("Digite un nombre :")
-    edad = input("Digite una edad :")
+    print(f'Iniciando programa ')
+    nombre = input("Digite un nombre : ")
+    edad = input("Digite una edad : ")
     # Crear una persona
-    persona1 = Persona()
-    persona1.edad = edad;
-    persona1.nombre = nombre;
+    persona3 = Persona()
+    persona3.edad = edad ;
+    persona3.nombre = nombre
 
-    print(f"{persona1.nombre} tiene {persona1.edad} años.")
+
+    print(f"{persona3.nombre} tiene {persona3.edad} años.")
 
 # Inicio del programa principal
 if __name__ == '__main__':
